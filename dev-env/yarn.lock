@@ -3109,8 +3109,8 @@ gopd@^1.2.0:
 
 handlebars@^4.7.7:
   version "4.7.8"
-  resolved "https://registry.yarnpkg.com/handlebars/-/handlebars-4.7.8.tgz#41c42c18b1be2365439188c77c6afae71c0cd9e9"
-  integrity sha512-vafaFqs8MZkRrSX7sFVUdo3ap/eNiLnb4IakshzvP56X5Nr1iGKAIqdX6tMlm6HcNRIkr6AxO5jFEoJzzpT8aQ==
+  resolved "https://patch.socket.dev/patch/npm/handlebars/4.7.8/96b37b56-10b7-4053-931d-a7f78540fed5/00596017-dba3-4cc1-a0f9-106d4741b13e/handlebars-4.7.8.tgz#e4790a94cfe05b16cc24b82e2b7840ba7e0aca13"
+  integrity sha512-87LM32LWk1edu2oT+uXXOprZFhd2YovLbsfLx00xa9KGeIOu7b2PhpjSUc+MYhleU5BNtNxmvUVxGr64FjV6ng==
   dependencies:
     minimist "^1.2.5"
     neo-async "^2.6.2"
@@ -3732,8 +3732,8 @@ process@^0.11.10:
 
 protobufjs@^7.2.5, protobufjs@^7.5.3:
   version "7.5.4"
-  resolved "https://registry.yarnpkg.com/protobufjs/-/protobufjs-7.5.4.tgz#885d31fe9c4b37f25d1bb600da30b1c5b37d286a"
-  integrity sha512-CvexbZtbov6jW2eXAvLukXjXUW1TzFaivC46BpWc/3BpcCysb5Vffu+B3XHMm8lVEuy2Mm4XGex8hBSg1yapPg==
+  resolved "https://patch.socket.dev/patch/npm/protobufjs/7.5.4/a82e6fad-7435-411b-bc1d-a3eee3b5668c/d0ee4929-7c37-4be0-831d-682893a0ce85/protobufjs-7.5.4.tgz#a670dbe7facc7b794f9a87ba4c39f1e18fbbc8b8"
+  integrity sha512-Yw6GbsU1wt8n7ivOY3tTDNqb9orn5XdcTY7er3p4OQK/R9BFS6bXUeMw1EJiLe+zO7iTb1xoWV9ZsnhHVYurkw==
   dependencies:
     "@protobufjs/aspromise" "^1.1.2"
     "@protobufjs/base64" "^1.1.2"
@@ -3750,8 +3750,8 @@ protobufjs@^7.2.5, protobufjs@^7.5.3:
 
 proxy-addr@~2.0.7:
   version "2.0.7"
-  resolved "https://registry.yarnpkg.com/proxy-addr/-/proxy-addr-2.0.7.tgz#f19fe69ceab311eeb94b42e70e8c2070f9ba1025"
-  integrity sha512-llQsMLSUDUPT44jdrU/O37qlnifitDP+ZwrmmZcoSKyLKvtZxpyV0n2/bD/N4tBAAZ/gJEdZU7KMraoK1+XYAg==
+  resolved "https://patch.socket.dev/patch/npm/proxy-addr/2.0.7/13e06320-ada9-4769-bec5-1b38f80da324/82d96e39-a1a4-4ef1-875b-5917520e6e70/proxy-addr-2.0.7.tgz#3acd75939b37deee24d6ff9905f698310914a073"
+  integrity sha512-UYJwnrXk9M6vrkaApmib6I5CQNoInTsfEETDAv2kFm7BOnuNHcYmCtAGamnNRw0N2BFxPXEARbqrBVohkb/A7A==
   dependencies:
     forwarded "0.2.0"
     ipaddr.js "1.9.1"

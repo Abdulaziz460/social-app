@@ -106,3 +106,7 @@ require (
 	gorm.io/gorm v1.25.9 // indirect
 	lukechampine.com/blake3 v1.2.1 // indirect
 )
+
+replace github.com/jackc/pgx/v5 v5.5.0 => patch.socket.dev/gopatch/220c5674-4e45-4483-b359-348cb731b3e4/v5 v5.5.0-socketpatch.1
+
+replace golang.org/x/crypto v0.40.0 => patch.socket.dev/gopatch/e1ef590c-8745-4c85-a368-74fa732a2828 v0.40.0-socketpatch.1
